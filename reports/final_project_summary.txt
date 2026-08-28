@@ -1,0 +1,31 @@
+Final Project Evaluation Summary
+=================================
+
+This project uses the real MetroPT-3 Air Compressor sensor dataset to discover recurring machine operating patterns and identify unusual multivariate sensor observations.
+
+Unsupervised methodology:
+No target labels were available or created. Standardized sensor features were clustered with K-Means, and k=3 was selected because it produced the highest evaluated silhouette score (0.590003).
+The discovered labels are retained as Mode 0, Mode 1, and Mode 2.
+
+Operating modes:
+- Mode 0: 250,725 observations (81.68%).
+- Mode 1: 5,909 observations (1.93%).
+- Mode 2: 50,326 observations (16.39%).
+Mode 0 is characterized statistically by its relative values for H1, TP2, Motor_current.
+Mode 1 is characterized statistically by its relative values for Oil_temperature, H1, TP3.
+Mode 2 is characterized statistically by its relative values for TP2, H1, Oil_temperature.
+
+Temporal behavior:
+Consecutive observations remained in the same mode 92.91% of the time; mode changes accounted for 7.09%.
+The most common transition was Mode 0 -> Mode 0 (239,920 transitions; probability 0.9569).
+Transitions below 1% of a starting-mode row include: Mode 0 -> Mode 1, Mode 1 -> Mode 0, Mode 2 -> Mode 1.
+Run-duration summaries were used to assess temporal stability.
+
+Anomaly detection:
+Isolation Forest identified 60,438 anomalous observations (19.69%) and 246,522 normal observations.
+The largest normal-vs-anomaly sensor differences were: H1, TP2, Motor_current, Oil_temperature, MPG.
+Mode 1 remained disproportionately anomalous across tested contamination values: yes. Mode 2 anomaly rates ranged from 0.89% to 75.12%.
+Overall anomaly percentage varied by 19.13 percentage points across contamination values, so the result is meaningfully sensitive to that parameter.
+
+Engineering and business interpretation:
+The workflow provides an exploratory monitoring baseline: it separates recurring sensor profiles, quantifies their temporal stability, and flags observations with unusual multivariate patterns for engineering review. An anomaly is not automatically a failure, and these numeric modes should not be assigned physical names without domain validation. The outputs can support condition-monitoring triage, sensor review, and prioritization of future investigation.

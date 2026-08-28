@@ -1,0 +1,19 @@
+Operating Mode Summary
+======================
+
+K-Means discovered 3 operating modes, referred to here as Mode 0, Mode 1, and Mode 2.
+
+Mode distribution:
+- Mode 0: 250,725 observations (81.68%).
+- Mode 1: 5,909 observations (1.93%).
+- Mode 2: 50,326 observations (16.39%).
+
+Mode characteristics:
+- Mode 0 differs most from the overall profile in H1=8.900, TP2=0.064, Motor_current=1.351.
+- Mode 1 differs most from the overall profile in Oil_temperature=45.555, H1=-0.010, TP3=5.334.
+- Mode 2 differs most from the overall profile in TP2=8.189, H1=0.594, Oil_temperature=66.312.
+
+Most distinguishing features:
+- LPS, Reservoirs, TP3, Towers, Oil_temperature.
+
+These descriptions report statistical differences between numeric clusters. They do not assign operational meanings such as failure, idle, or normal operation without further domain validation.

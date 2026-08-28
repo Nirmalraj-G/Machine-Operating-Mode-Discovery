@@ -1,0 +1,44 @@
+Mode Transition Summary
+=======================
+
+Total chronological observations analyzed: 306,960
+Time range: 2020-02-01 00:00:00 to 2020-09-01 03:59:00
+Total mode transitions: 306,959
+Persistence percentage: 92.9118%
+Transition percentage: 7.0882%
+
+Transition counts:
+ from_mode  to_mode  transition_count
+         0        0            239920
+         0        1                80
+         0        2             10724
+         1        0                 0
+         1        1              5794
+         1        2               115
+         2        0             10804
+         2        1                35
+         2        2             39487
+
+Transition probabilities:
+ from_mode     to_0     to_1     to_2
+         0 0.956909 0.000319 0.042772
+         1 0.000000 0.980538 0.019462
+         2 0.214680 0.000695 0.784624
+
+Rare transitions (less than 1% of all transitions):
+ from_mode  to_mode  transition_count  percentage_of_transitions
+         0        1                80                   0.026062
+         1        0                 0                   0.000000
+         1        2               115                   0.037464
+         2        1                35                   0.011402
+
+Mode-duration statistics (minutes):
+ operating_mode  count      mean  median  min    max        std
+              0  10805 23.204535    19.0  1.0 2548.0  54.688952
+              1    115 51.382609     4.0  1.0 2898.0 283.887938
+              2  10839  4.643048     2.0  1.0 3727.0  59.718292
+
+Most common mode transition: Mode 0 -> Mode 0 (239,920 occurrences).
+Most persistent mode: Mode 1.
+
+Modes are reported numerically and are not assigned semantic operational names at this stage.

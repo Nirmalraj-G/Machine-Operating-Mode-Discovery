@@ -1,0 +1,14 @@
+metric,value,basis
+selected_k,3,Highest silhouette score
+best_silhouette_score,0.5900026929562943,K-Means evaluation
+total_observations,306960,Clustered dataset
+persistence_percentage,92.91176599843371,Weighted transition diagonal
+transition_percentage,7.088234001566292,Complement of persistence
+anomalous_observations,60438.0,Isolation Forest
+anomaly_percentage,19.68921032056294,Isolation Forest
+most_common_transition,Mode 0 -> Mode 0,"Count 239,920; probability 0.956909"
+top_mode_separation_features,"LPS, Reservoirs, TP3, Towers, Oil_temperature",Mean range / overall standard deviation
+top_anomaly_sensor_differences,"H1, TP2, Motor_current, Oil_temperature, MPG",Normal-vs-anomaly absolute mean difference
+contamination_sensitivity_range,19.126922074537397,Percentage-point range across tested settings
+mode_1_disproportionately_anomalous,True,Across all contamination settings
+anomaly_conclusion,sensitive,Contamination experiment

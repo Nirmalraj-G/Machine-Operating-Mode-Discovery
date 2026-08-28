@@ -1,0 +1,20 @@
+Anomaly Sensitivity Summary
+============================
+
+Evaluated contamination values: 0.01, 0.02, 0.05, 0.10, 0.15, 0.20.
+Overall anomaly percentage changed by 19.1269 percentage points from the lowest to highest contamination setting.
+
+Anomaly percentages by contamination and operating mode:
+ contamination  total_observations  anomalous_observations  normal_observations  anomaly_percentage  mode_0_anomalies  mode_0_anomaly_percentage  mode_1_anomalies  mode_1_anomaly_percentage  mode_2_anomalies  mode_2_anomaly_percentage
+          0.01              306960                    2680               304280            0.873078               356                   0.141988              1877                  31.765104               447                   0.888209
+          0.02              306960                    5036               301924            1.640605              1737                   0.692791              2535                  42.900660               764                   1.518102
+          0.05              306960                   15348               291612            5.000000              4561                   1.819125              5885                  99.593840              4902                   9.740492
+          0.10              306960                   30696               276264           10.000000             10005                   3.990428              5904                  99.915383             14787                  29.382427
+          0.15              306960                   46044               260916           15.000000             13224                   5.274305              5909                 100.000000             26911                  53.473354
+          0.20              306960                   61392               245568           20.000000             17680                   7.051551              5909                 100.000000             37803                  75.116242
+
+Mode 1 remains disproportionately anomalous across all settings: yes.
+Mode 2 remains highly anomalous (at least 50% at every setting): no.
+Overall anomaly conclusions are sensitive to the contamination setting.
+
+An anomaly represents an unusual multivariate sensor pattern. These results do not establish that an observation represents a failure.

@@ -1,0 +1,14 @@
+Operating Mode Validation Summary
+==================================
+
+K-Means discovered 3 operating modes: Mode 0, Mode 1, and Mode 2.
+
+Mode distribution:
+- Mode 0: 250,725 observations (81.68%).
+- Mode 1: 5,909 observations (1.93%).
+- Mode 2: 50,326 observations (16.39%).
+
+Strongest separating features by maximum mean difference relative to overall standard deviation: LPS, Reservoirs, TP3, Towers, Oil_temperature.
+PCA explained variance ratio: component 1 = 0.429150, component 2 = 0.202165; combined = 0.631315.
+
+Conclusion: The modes appear reasonably separated based on the calculated feature evidence: yes. This conclusion describes statistical separation only and does not assign physical machine-state names.

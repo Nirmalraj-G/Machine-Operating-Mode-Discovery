@@ -1,0 +1,21 @@
+Anomaly Detection Summary
+==========================
+
+Dataset size: 306,960 observations.
+Number of sensor features: 15.
+Isolation Forest configuration: n_estimators=200, contamination='auto', random_state=42.
+Preprocessing: median imputation followed by StandardScaler.
+
+Anomalous observations: 60,438 (19.6892%).
+Normal observations: 246,522.
+
+Anomalies by operating mode:
+                total_observations  anomalous_observations  normal_observations  anomaly_percentage
+operating_mode                                                                                     
+0                           250725                   17295               233430            6.897996
+1                             5909                    5909                    0          100.000000
+2                            50326                   37234                13092           73.985614
+
+Top sensor differences: H1, TP2, Motor_current, Oil_temperature, MPG.
+
+Interpretation: An anomaly represents an observation with an unusual multivariate sensor pattern. Mode 1 has the highest anomaly percentage, which is an observation about the detected data distribution and is not proof of failure or fault.
